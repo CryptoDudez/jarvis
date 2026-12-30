@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T05:13:00+02:00",
-  "from": "2026-12-22",
-  "to": "2026-12-28",
+  "updated": "2026-12-30T05:13:00+02:00",
+  "from": "2026-12-23",
+  "to": "2026-12-29",
   "source": "Metricool",
-  "tiktok": { "handle": "niche.co", "followers": 34, "newFollowers": 5, "totalLikes": 1084, "likesGained": 83, "views": 0,
-    "prev": { "followers": 29, "newFollowers": 0, "totalLikes": 1001, "likesGained": 1001, "views": null } },
-  "instagram": { "handle": "nicheco.offcial", "followers": 4, "newFollowers": 0, "views": 122, "reach": 113,
-    "prev": { "followers": 4, "newFollowers": 0, "views": 523, "reach": 459 } }
+  "tiktok": { "handle": "niche.co", "followers": 34, "newFollowers": 4, "totalLikes": 1084, "likesGained": 44, "views": 0,
+    "prev": { "followers": 30, "newFollowers": 1, "totalLikes": 1040, "likesGained": 1040, "views": null } },
+  "instagram": { "handle": "nicheco.offcial", "followers": 4, "newFollowers": 0, "views": 118, "reach": 110,
+    "prev": { "followers": 4, "newFollowers": 0, "views": 377, "reach": 331 } }
 }
